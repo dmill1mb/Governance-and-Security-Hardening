@@ -15,6 +15,13 @@ You do not need any Azure experience to follow this. Each step says what it does
 - **Watch the spending:** set a monthly budget with an alert for actual spend and an alert for forecast spend.
 - **Name the framework:** say which NIST Cybersecurity Framework function each control belongs to.
 
+
+## Loom Video
+
+
+https://github.com/user-attachments/assets/fe050693-f653-42a8-817f-25e1464e2b9e
+
+
 ## Words you will see
 
 | Word | What it means here |
